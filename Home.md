@@ -30,10 +30,24 @@ Fichero usado --> Enunciados.txt
 
 ### Prototipos de las funciones utilizadas:
 * void get_input(int *input); 
+
+![](https://media.discordapp.net/attachments/676494729311158317/713450098373427200/getimput.PNG)
+
 * void printear_jugador(struct juego juego);
+
+![](https://media.discordapp.net/attachments/676494729311158317/713450077112369243/printear_jugador.PNG)
+
 * void printear_opciones(char *opciones_texto[], int opcion_elegida);
+
+![](https://media.discordapp.net/attachments/676494729311158317/713450199930110042/printearopciones.PNG)
+
 * int calcular_puntos(struct jugador jugador);
+
+![](https://media.discordapp.net/attachments/676494729311158317/713450201683329024/puntos.PNG)
+
 * void printear_bienvenida();
+
+![]( https://media.discordapp.net/attachments/676494729311158317/713450204195717190/printearbienbienvenida.PNG)
 
 ### Recursos alternativos no dados en clase
 * Operador ternario 
