@@ -11,6 +11,8 @@ Empieza el jugador 1 con 3 opciones disponibles, y luego le sigue el jugador 2 q
 
 Las decisiones se deben de tomar de forma meditada ya que cada una tiene una puntuación del 1 al 3, de esta forma quien haya pensado la decisión correctamente recibirá mayor o menor puntuación. Una vez acabadas las 8 rondas se mostrarán las puntuaciones finales y el ganador, o en su defecto, si la partida ha resultado en empate.
 
+![](https://media.discordapp.net/attachments/676494729311158317/713481193332670505/Diagrama.png)
+
 Para comenzar a jugar tendréis que presionar "1" o si quereis salir solamente pulsar cualquier otra tecla.
 Después tenéis que elegir vuestros nombres (apodos) para saber a quien le toca en cada ronda.
 
