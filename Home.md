@@ -22,8 +22,8 @@ En el siguiente link se puede ver el video de una partida siendo ejecutada con c
 
 ### Explicación del código
 
-### Tres librerias --> 
-<stdio.h>, <stdlib.h>, <string.h> y un define de RONDAS 8
+### Tres librerias 
+-->  <stdio.h>, <stdlib.h>, <string.h> y un define de RONDAS 8
 
 ### 2 estructuras usadas (jugadores, juego) 
 
