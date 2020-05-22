@@ -14,6 +14,8 @@ Las decisiones se deben de tomar de forma meditada ya que cada una tiene una pun
 Para comenzar a jugar tendréis que presionar "1" o si quereis salir solamente pulsar cualquier otra tecla.
 Después tenéis que elegir vuestros nombres (apodos) para saber a quien le toca en cada ronda.
 
+Es importante señalar que el código esta  "optimizado" de tal forma que aunque se agreguen 300 rondas, el código no se haría mucho más complicado o tedioso de realizar. 
+
 En el siguiente link se puede ver el video de una partida siendo ejecutada con comentarios explicativos
 
 [Video del juego corriendo en consola] (https://youtu.be/VGoE9g6RBUc )
@@ -60,7 +62,11 @@ En el siguiente link se puede ver el video de una partida siendo ejecutada con c
 
 ![]( https://media.discordapp.net/attachments/676494729311158317/713450204195717190/printearbienbienvenida.PNG)
 
-### Bucle que mantiene al juego en marcha
+### Bucle que mantiene al juego en marcha (optimización)
+
+La utilización de las funciones planteadas, de las estructuras y del fichero enunciados.txt permite que el código quede muy optimizado, ya que independientemente del numero de rondas el bucle que pone en marcha al juego sería exactamente el mismo. 
+
+A continuación se muestra el bucle while principal que se utiliza para el juego
 
 ![](https://media.discordapp.net/attachments/676494729311158317/713463512902402098/while1.PNG?width=655&height=557)
 ![](https://media.discordapp.net/attachments/676494729311158317/713463514622197760/while2.PNG)
