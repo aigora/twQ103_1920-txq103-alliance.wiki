@@ -36,7 +36,7 @@ En el siguiente link se puede ver el video de una partida siendo ejecutada con c
 ![](https://media.discordapp.net/attachments/676494729311158317/713464387884548106/struct_jugador.PNG)
 
 ### 3 funciones usadas
--(2 funcion void y 1 funcion int)
+-->(2 funcion void y 1 funcion int)
 
 ### Fichero usado 
 --> Enunciados.txt
