@@ -6,6 +6,12 @@ Las decisiones se deben de tomar de forma meditada ya que cada una tiene una pun
 Para comenzar a jugar tendréis que presionar "1" o si quereis salir solamente pulsar cualquier otra tecla.
 Después tenéis que elegir vuestros nombres (apodos) para saber a quien le toca en cada ronda.
 
+2 vectores de estructuras usados
+3 funciones usadas-(2 funcion void y 1 funcion int)
+Fichero usado --> Enunciados.txt
+
+
+
 
 
 
