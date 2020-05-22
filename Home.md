@@ -20,7 +20,8 @@ Es importante señalar que el código esta  "optimizado" de tal forma que aunque
 
 En el siguiente link se puede ver el video de una partida siendo ejecutada con comentarios explicativos
 
-[Video del juego corriendo en consola] (https://youtu.be/VGoE9g6RBUc )
+### [Video del juego corriendo en consola] 
+(https://youtu.be/VGoE9g6RBUc )
 
 ### Explicación del código
 
