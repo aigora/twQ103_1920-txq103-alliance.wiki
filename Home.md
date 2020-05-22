@@ -79,7 +79,7 @@ A continuación se muestra el bucle while principal que se utiliza para el juego
 
 
 ### Recursos alternativos no dados en clase
-* Operador ternario 
-* Punteros
+* Operador ternario (Se utiliza en la funcion printear_jugador)
+* Punteros 
 
 
