@@ -20,13 +20,24 @@ En el siguiente link se puede ver el video de una partida siendo ejecutada con c
 
 ### Explicación del código
 
-Tres librerias --> <stdio.h>, <stdlib.h>, <string.h> y un define de TURNOS 8
+### Tres librerias --> 
+<stdio.h>, <stdlib.h>, <string.h> y un define de RONDAS 8
 
-2 estructuras usadas (jugadores, juego) 
+### 2 estructuras usadas (jugadores, juego) 
 
-3 funciones usadas-(2 funcion void y 1 funcion int)
+* Struct jugadores 
 
-Fichero usado --> Enunciados.txt
+![](https://media.discordapp.net/attachments/676494729311158317/713464385569554432/struct_juego.PNG)
+
+* Struct juego 
+
+![](https://media.discordapp.net/attachments/676494729311158317/713464387884548106/struct_jugador.PNG)
+
+### 3 funciones usadas
+-(2 funcion void y 1 funcion int)
+
+### Fichero usado 
+--> Enunciados.txt
 
 ### Prototipos de las funciones utilizadas:
 * void get_input(int *input); 
@@ -43,11 +54,16 @@ Fichero usado --> Enunciados.txt
 
 * int calcular_puntos(struct jugador jugador);
 
-![](https://media.discordapp.net/attachments/676494729311158317/713450201683329024/puntos.PNG)
+![](https://media.discordapp.net/attachments/676494729311158317/713463962502693005/calcularpuntos.PNG)
 
 * void printear_bienvenida();
 
 ![]( https://media.discordapp.net/attachments/676494729311158317/713450204195717190/printearbienbienvenida.PNG)
+
+### Bucle que mantiene al juego en marcha
+
+![](https://media.discordapp.net/attachments/676494729311158317/713463512902402098/while1.PNG?width=655&height=557)
+![](https://media.discordapp.net/attachments/676494729311158317/713463514622197760/while2.PNG)
 
 ### Recursos alternativos no dados en clase
 * Operador ternario 
