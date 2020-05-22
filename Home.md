@@ -56,6 +56,12 @@ En el siguiente link se puede ver el video de una partida siendo ejecutada con c
 
 * int calcular_puntos(struct jugador jugador);
 
+Para calcular puntos, se necesita poder acceder a todas las posiciones del vector de decisiones de cada jugador. Para ello se sigue el siguiente algoritmo:
+
+![](https://media.discordapp.net/attachments/676494729311158317/713467220730314782/puntosss.PNG)
+
+De esta forma, la función queda programada de la siguiente manera: 
+
 ![](https://media.discordapp.net/attachments/676494729311158317/713463962502693005/calcularpuntos.PNG)
 
 * void printear_bienvenida();
@@ -70,6 +76,7 @@ A continuación se muestra el bucle while principal que se utiliza para el juego
 
 ![](https://media.discordapp.net/attachments/676494729311158317/713463512902402098/while1.PNG?width=655&height=557)
 ![](https://media.discordapp.net/attachments/676494729311158317/713463514622197760/while2.PNG)
+
 
 ### Recursos alternativos no dados en clase
 * Operador ternario 
