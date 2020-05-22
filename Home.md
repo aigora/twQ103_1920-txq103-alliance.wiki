@@ -7,3 +7,6 @@ Para comenzar a jugar tendréis que presionar "1" o si quereis salir solamente p
 Después tenéis que elegir vuestros nombres (apodos) para saber a quien le toca en cada ronda.
 
 
+
+
+
